@@ -4,7 +4,8 @@
 
 <!-- PROFILE BANNER -->
 <p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="CODED banner">
+  <img src="<img width="1690" height="328" alt="Analysis output 1" src="https://github.com/user-attachments/assets/b89fcbfe-0990-45a5-99d8-4ae8b90f2977" />
+" width="100%" alt="CODED banner"
 </p>
 
 <h3 align="center">
