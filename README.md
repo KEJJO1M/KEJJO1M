@@ -1,12 +1,10 @@
 # 👋 HELLO, I'M MUHIRE JOY (KEJJO)
 
-\<p align="center">   \<img src="assets/profile-banner.png" width="100%" alt="Muhire Joy - Passionate Software Developer"/> \</p>
+\<p align="center">   \<img src="assets/profile-banner.png" width="100%" alt="Muhire Joy - Aspiring Full Stack Developer"/> \</p>
 
-\<h3 align="center">   🖤 PASSIONATE SOFTWARE DEVELOPER | TECHNOLOGY ENTHUSIAST 💜 \</h3>
+\<h3 align="center">   🖤 ASPIRING FULL STACK DEVELOPER | TECHNOLOGY ENTHUSIAST 💜 \</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,html,css,tailwind,go,ruby,rust,cs,cpp,php,python&theme=dark&perline=11&size=32](https://skillicons.dev/icons?i=js,html,css,tailwind,go,ruby,rust,cs,cpp,php,python\&theme=dark\&perline=11\&size=32)" />
-\</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=js,html,css,tailwind,go,ruby,rust,cs,cpp,php,python&theme=dark&perline=11](https://skillicons.dev/icons?i=js,html,css,tailwind,go,ruby,rust,cs,cpp,php,python\&theme=dark\&perline=11)" /> \</p>
 
 ---
 
@@ -14,7 +12,7 @@
 
 I'm **Muhire Joy**, also known as **KEJJO**.
 
-I'm a passionate software developer interested in technology, programming, innovation and problem-solving. I enjoy building websites, exploring new technologies and creating practical projects. I am also interested in databases and developing solutions that can make a positive impact.
+I'm an aspiring software developer passionate about technology, programming, innovation and problem-solving. I enjoy building websites, exploring new technologies and creating practical projects. I am also interested in web development, databases and developing solutions that can make a positive impact.
 
 ---
 
@@ -22,25 +20,35 @@ I'm a passionate software developer interested in technology, programming, innov
 
 ### 💻 Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,php,python,go,ruby,rust,cs,cpp&theme=dark&size=32](https://skillicons.dev/icons?i=html,css,js,ts,php,python,go,ruby,rust,cs,cpp\&theme=dark\&size=32)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,php,python,go,ruby,rust,cs,cpp&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,php,python,go,ruby,rust,cs,cpp\&theme=dark)" />
+\</p>
 
 ### 🎨 Frameworks & Libraries
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=tailwind,vue,react,bootstrap,laravel,vite&theme=dark&size=32](https://skillicons.dev/icons?i=tailwind,vue,react,bootstrap,laravel,vite\&theme=dark\&size=32)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=tailwind,vue,react,bootstrap,laravel,vite&theme=dark](https://skillicons.dev/icons?i=tailwind,vue,react,bootstrap,laravel,vite\&theme=dark)" />
+\</p>
 
 ### 🗄️ Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,firebase,mongodb&theme=dark&size=32](https://skillicons.dev/icons?i=mysql,postgres,firebase,mongodb\&theme=dark\&size=32)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,firebase,mongodb&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,firebase,mongodb\&theme=dark)" />
+\</p>
 
 ### ⚙️ Applications & Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=vscode,git,github,nodejs,npm,figma,postman,linux,windows&theme=dark&size=32](https://skillicons.dev/icons?i=vscode,git,github,nodejs,npm,figma,postman,linux,windows\&theme=dark\&size=32)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,git,github,nodejs,npm,figma,postman,linux,windows&theme=dark](https://skillicons.dev/icons?i=vscode,git,github,nodejs,npm,figma,postman,linux,windows\&theme=dark)" />
+\</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-\<table> \<tr> \<td width="33%" align="center" valign="top">
+\<table>
+\<tr>
+\<td width="33%" align="center" valign="top">
 
 ### 🎮 Sorting Bubbles Game
 
@@ -48,7 +56,8 @@ A JavaScript game development project with levels, scoring, sound effects and sm
 
 [**View Project →**](https://github.com/KEJJO1M)
 
-\</td> \<td width="33%" align="center" valign="top">
+\</td>
+\<td width="33%" align="center" valign="top">
 
 ### ♻️ Bio-Cycle
 
@@ -56,7 +65,8 @@ A technology-based solution for waste management, recycling and tree planting.
 
 [**View Project →**](https://github.com/KEJJO1M)
 
-\</td> \<td width="33%" align="center" valign="top">
+\</td>
+\<td width="33%" align="center" valign="top">
 
 ### 📖 LaughTales
 
@@ -72,11 +82,9 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=KEJJO1M&show_icons=true&theme=tokyonight&bg_color=000000&title_color=bc7aff&icon_color=bc7aff&text_color=ffffff&border_color=8b2cff](https://github-readme-stats.vercel.app/api?username=KEJJO1M\&show_icons=true\&theme=tokyonight\&bg_color=000000\&title_color=bc7aff\&icon_color=bc7aff\&text_color=ffffff\&border_color=8b2cff)" />   \<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=KEJJO1M&theme=tokyonight&background=000000&ring=bc7aff&fire=bc7aff&currStreakLabel=bc7aff&border=8b2cff](https://github-readme-streak-stats.herokuapp.com/?user=KEJJO1M\&theme=tokyonight\&background=000000\&ring=bc7aff\&fire=bc7aff\&currStreakLabel=bc7aff\&border=8b2cff)" /> \</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=KEJJO1M&show_icons=true&theme=tokyonight&bg_color=000000&title_color=bc7aff&icon_color=bc7aff&text_color=ffffff&border_color=8b2cff&hide_border=false](https://github-readme-stats.vercel.app/api?username=KEJJO1M\&show_icons=true\&theme=tokyonight\&bg_color=000000\&title_color=bc7aff\&icon_color=bc7aff\&text_color=ffffff\&border_color=8b2cff\&hide_border=false)" />   \<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=KEJJO1M&theme=tokyonight&background=000000&ring=bc7aff&fire=bc7aff&currStreakLabel=bc7aff&border=8b2cff](https://github-readme-streak-stats.herokuapp.com/?user=KEJJO1M\&theme=tokyonight\&background=000000\&ring=bc7aff\&fire=bc7aff\&currStreakLabel=bc7aff\&border=8b2cff)" /> \</p>
 
-## 💻 Most Used Languages
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KEJJO1M&layout=compact&theme=tokyonight&bg_color=000000&title_color=bc7aff&text_color=ffffff&border_color=8b2cff](https://github-readme-stats.vercel.app/api/top-langs/?username=KEJJO1M\&layout=compact\&theme=tokyonight\&bg_color=000000\&title_color=bc7aff\&text_color=ffffff\&border_color=8b2cff)" /> \</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KEJJO1M&layout=compact&theme=tokyonight&bg_color=000000&title_color=bc7aff&text_color=ffffff&border_color=8b2cff](https://github-readme-stats.vercel.app/api/top-langs/?username=KEJJO1M\&layout=compact\&theme=tokyonight\&bg_color=000000\&title_color=bc7aff\&text_color=ffffff\&border_color=8b2cff)" /> \</p>
 
 ---
 
@@ -92,6 +100,10 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 
 ---
 
-\<h3 align="center">   💜 Thanks for visiting my profile! \</h3>
+\<h3 align="center">
+&#x20; 💜 Thanks for visiting my profile!
+\</h3>
 
-\<p align="center">   ⭐ Keep Learning | Keep Building | Keep Growing ⭐ \</p>
+\<p align="center">
+&#x20; ⭐ Keep Learning | Keep Building | Keep Growing ⭐
+\</p>
