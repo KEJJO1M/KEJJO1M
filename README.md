@@ -88,7 +88,17 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 ## 🐍 My GitHub Contributions
 ## 📈 My GitHub Activity
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=KEJJO1M&theme=tokyo-night)
+<!-- 1. Activity graph -->
+![Activity](https://github-readme-activity-graph.vercel.app/graph?username=KEJJO1M&theme=tokyo-night)
+
+<!-- 2. Summary card -->
+![Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KEJJO1M&theme=tokyonight)
+
+<!-- 3. Streak card -->
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=KEJJO1M&theme=tokyonight)
+
+<!-- 4. Trophies -->
+![Trophies](https://github-profile-trophy.vercel.app/?username=KEJJO1M&theme=tokyonight)
 
 <!-- <p align="center">
   <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/KEJJO1M/KEJJO1M/output/github-contribution-grid-snake-dark.svg"/>
