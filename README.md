@@ -87,9 +87,9 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 
 ## 🐍 My GitHub Contributions
 
-<p align="center">
+<!-- <p align="center">
   <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/KEJJO1M/KEJJO1M/output/github-contribution-grid-snake-dark.svg"/>
-</p>
+</p> -->
 
 ---
 
