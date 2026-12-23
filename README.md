@@ -117,3 +117,5 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 <p align="center">
   Keep Learning | Keep Building | Keep Growing 🚀
 </p>
+<!-- shows your follower count; clicking opens your profile -->
+[![Follow](https://img.shields.io/github/followers/KEJJO1M?label=Follow&style=social)](https://github.com/KEJJO1M)
