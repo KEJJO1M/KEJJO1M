@@ -3,7 +3,7 @@ html
 # 👋 HELLO, I'M MUHIRE JOY (KEJJO)
 
 <p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Muhire Joy - KEJJO"/>
+  <img src="assets/profile-banner.png" width="100%" alt="KEJJO Coding Banner">
 </p>
 
 <h3 align="center">
