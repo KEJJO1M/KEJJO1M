@@ -2,19 +2,13 @@
 
 <!-- markdownlint-disable MD033 MD013 -->
 
-<!-- PROFILE BANNER -->
 <p align="center">
-  <!-- one img tag, one src -->
   <img width="100%" alt="CODED banner" src="https://github.com/user-attachments/assets/b89fcbfe-0990-45a5-99d8-4ae8b90f2977" />
 </p>
 
 <h3 align="center">
   💜 PASSIONATE SOFTWARE DEVELOPER | TECHNOLOGY ENTHUSIAST
 </h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,tailwind,go,ruby,rust,cs,cpp,php,python&theme=dark&perline=11&size=24" alt="Main skills"/>
-</p>
 
 ---
 
@@ -28,29 +22,13 @@ I'm a passionate software developer interested in technology, programming, innov
 
 ## 🛠️ Skills & Technologies
 
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,go,ruby,rust,cs,cpp&theme=dark&size=24" alt="Programming languages"/>
-</p>
-
-### 🚀 Frameworks & Libraries
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tailwind,vue,react,laravel,bootstrap,vite&theme=dark&size=24" alt="Frameworks and libraries"/>
-</p>
-
-### 🗄️ Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,mongodb&theme=dark&size=24" alt="Databases"/>
-</p>
-
-### ⚙️ Applications & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,nodejs,npm,figma,postman,linux,windows&theme=dark&size=24" alt="Applications and tools"/>
-</p>
+| Skill | Technologies |
+| :---: | :--- |
+| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| **Frontend** | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+| **Backend** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) |
+| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) |
+| **Tools** | ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square) |
 
 ---
 
@@ -93,8 +71,8 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=KEJJO1M&show_icons=true&theme=tokyonight&bg_color=000000&title_color=bc7aff&icon_color=bc7aff&text_color=ffffff&border_color=8b2cff" alt="GitHub stats"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=KEJJO1M&theme=tokyonight&background=000000&ring=bc7aff&fire=bc7aff&currStreakLabel=bc7aff&border=8b2cff" alt="GitHub streak"/>
+  <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=KEJJO1M&show_icons=true&theme=tokyonight&bg_color=000000&title_color=bc7aff&icon_color=bc7aff&text_color=ffffff&border_color=8b2cff"/>
+  <img width="49%" alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=KEJJO1M&theme=tokyonight&background=000000&ring=bc7aff&fire=bc7aff&currStreakLabel=bc7aff&border=8b2cff"/>
 </p>
 
 ---
@@ -102,7 +80,7 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KEJJO1M&layout=compact&theme=tokyonight&bg_color=000000&title_color=bc7aff&text_color=ffffff&border_color=8b2cff" alt="Most used languages"/>
+  <img width="60%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KEJJO1M&layout=compact&theme=tokyonight&bg_color=000000&title_color=bc7aff&text_color=ffffff&border_color=8b2cff"/>
 </p>
 
 ---
@@ -110,7 +88,7 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 ## 🐍 My GitHub Contributions
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KEJJO1M/KEJJO1M/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/KEJJO1M/KEJJO1M/output/github-contribution-grid-snake-dark.svg"/>
 </p>
 
 ---
@@ -118,18 +96,10 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 ## 🔗 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/KEJJO1M">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="YOUR_INSTAGRAM_LINK">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="YOUR_YOUTUBE_LINK">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-  <a href="YOUR_LINKEDIN_LINK">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  <a href="https://github.com/KEJJO1M"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="YOUR_INSTAGRAM_LINK"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="YOUR_YOUTUBE_LINK"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+  <a href="YOUR_LINKEDIN_LINK"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
 ---
