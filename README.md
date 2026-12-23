@@ -102,3 +102,41 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 
 <p align="center">
   <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KEJJO1M&layout=compact&theme=tokyonight&bg_color=000000&title_color=bc7aff&text_color=ffffff&border_color=8b2cff" alt="Most used languages"/>
+</p>
+
+---
+
+## 🐍 My GitHub Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KEJJO1M/KEJJO1M/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+</p>
+
+---
+
+## 🔗 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/KEJJO1M">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="YOUR_INSTAGRAM_LINK">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="YOUR_YOUTUBE_LINK">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  </a>
+  <a href="YOUR_LINKEDIN_LINK">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
+---
+
+<h3 align="center">
+  💜 ⭐ Thanks for visiting my profile! ⭐ 💜
+</h3>
+
+<p align="center">
+  Keep Learning | Keep Building | Keep Growing 🚀
+</p>
