@@ -1,25 +1,24 @@
-# 👋 HELLO, I'M MUHIRE JOY
+# 👋 HELLO, I'M MUHIRE JOY (KEJJO)
 
-\<h3 align="center">🚀 Aspiring Full Stack Developer | Technology Enthusiast\</h3>
+<p align="center">
+  <img src="assets/profile-banner.png" width="100%" alt="Muhire Joy - Aspiring Full Stack Developer"/>
+</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=9B72FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Learning+and+Building+Every+Day;Future+Software+Developer;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com/?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=9B72FF\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;Learning+and+Building+Every+Day;Future+Software+Developer;Turning+Ideas+Into+Reality)" /> \</p>
+<h3 align="center">
+  🖤 ASPIRING FULL STACK DEVELOPER | TECHNOLOGY ENTHUSIAST 💜
+</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,html,css,tailwind,go,ruby,rust,cs,cpp,php,python&theme=dark&perline=11" />
+</p>
 
 ---
 
-## 👨‍💻 About Me
-
-Hi there! Welcome to my GitHub profile! 👋
+## 👋 Hi There, Welcome to my GitHub profile!
 
 I'm **Muhire Joy**, also known as **KEJJO**.
 
-I'm an aspiring software developer passionate about technology, programming, innovation and problem-solving.
-
-- 🌱 Currently learning Web Development.
-- 💻 Interested in Frontend and Backend Development.
-- 🚀 Building practical coding projects.
-- ♻️ Interested in technology and sustainable development.
-- 🎯 My goal is to become a skilled software developer.
-- 📚 Always learning, exploring and improving my coding skills.
+I'm an aspiring software developer passionate about technology, programming, innovation and problem-solving. I enjoy building websites, exploring new technologies and creating practical projects. I am also interested in web development, databases and developing solutions that can make a positive impact.
 
 ---
 
@@ -27,65 +26,107 @@ I'm an aspiring software developer passionate about technology, programming, inn
 
 ### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,php](https://skillicons.dev/icons?i=html,css,js,php)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,go,ruby,rust,cs,cpp&theme=dark" />
+</p>
 
 ### 🎨 Frameworks & Libraries
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=tailwind,vue,react](https://skillicons.dev/icons?i=tailwind,vue,react)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=tailwind,vue,react,bootstrap,laravel,vite&theme=dark" />
+</p>
 
 ### 🗄️ Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,firebase](https://skillicons.dev/icons?i=mysql,postgres,firebase)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,mongodb&theme=dark" />
+</p>
 
-### ⚙️ Development Tools
+### ⚙️ Applications & Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,git,github,nodejs,npm,figma](https://skillicons.dev/icons?i=vscode,git,github,nodejs,npm,figma)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,nodejs,npm,figma,postman,linux,windows&theme=dark" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
 ### 🎮 Sorting Bubbles Game
 
-A game development project focused on JavaScript, interactive gameplay and problem-solving.
+A JavaScript game development project with levels, scoring, sound effects and smooth gameplay.
+
+**[View Project →](https://github.com/KEJJO1M)**
+
+</td>
+<td width="33%" align="center" valign="top">
 
 ### ♻️ Bio-Cycle
 
-A technology-based sustainability project focused on waste management, recycling and tree planting.
+A technology-based solution for waste management, recycling and tree planting.
 
-### 🌐 LaughTales
+**[View Project →](https://github.com/KEJJO1M)**
 
-An entertainment and storytelling platform featuring funny stories, myths, legends and fascinating discoveries.
+</td>
+<td width="33%" align="center" valign="top">
+
+### 📖 LaughTales
+
+A fun storytelling website with funny stories, myths, legends and fascinating discoveries.
+
+**[View Project →](https://github.com/KEJJO1M)**
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=KEJJO1M&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=KEJJO1M\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180"/>
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=KEJJO1M&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=KEJJO1M\&theme=tokyonight\&hide_border=true)" height="180"/>
-\</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=KEJJO1M&show_icons=true&theme=tokyonight&bg_color=000000&title_color=bc7aff&icon_color=bc7aff&text_color=ffffff&border_color=8b2cff&hide_border=false" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=KEJJO1M&theme=tokyonight&background=000000&ring=bc7aff&fire=bc7aff&currStreakLabel=bc7aff&border=8b2cff" />
+</p>
 
-## 💻 Most Used Languages
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KEJJO1M&layout=compact&theme=tokyonight&bg_color=000000&title_color=bc7aff&text_color=ffffff&border_color=8b2cff" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KEJJO1M&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KEJJO1M\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+---
+
+## 🐍 My Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KEJJO1M/KEJJO1M/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p>
-&#x20; \<a href="[https://github.com/KEJJO1M](https://github.com/KEJJO1M)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/KEJJO1M">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://www.youtube.com/">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-\<p align="center">   ⭐ Thanks for visiting my profile!   \<br/>   💜 Keep Learning | Keep Building | Keep Growing \</p>
+<h3 align="center">
+  💜 Thanks for visiting my profile!
+</h3>
+
+<p align="center">
+  ⭐ Keep Learning | Keep Building | Keep Growing ⭐
+</p>
