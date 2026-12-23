@@ -7,7 +7,7 @@ html
 </p>
 
 <h3 align="center">
-  💜 PASSIONATE SOFTWARE DEVELOPER | TECHNOLOGY ENTHUSIAST
+  💜 Enthusiastic SOFTWARE DEVELOPER | TECHNOLOGY ENTHUSIAST
 </h3>
 
 <p align="center">
