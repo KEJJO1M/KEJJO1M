@@ -88,8 +88,9 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 ## 🐍 My GitHub Contributions
 ## 📈 My GitHub Activity
 
-<!-- 1. Activity graph -->
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=KEJJO1M&theme=tokyo-night)
+<!-- 2. Summary card -->
+![Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KEJJO1M&theme=tokyonight)
+
 
 
 <!-- <p align="center">
