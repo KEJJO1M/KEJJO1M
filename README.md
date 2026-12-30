@@ -7,6 +7,7 @@
 </p>
 
 <h3 align="center"># 👋 HELLO, I'M MUHIRE JOY (KEJJO)
+  
  SOFTWARE DEVELOPER | TECHNOLOGY ENTHUSIAST | embedded system 
 </h3>
 
