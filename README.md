@@ -15,7 +15,7 @@
 
 ##  Hi There, Welcome to my GitHub profile! 
 
-I'm **Muhire Joy**, also known as **KEJJO**.
+I'm **Muhire Joy**,
 
 I'm a passionate software developer interested in technology, programming, innovation and problem-solving. I enjoy building amazing projects, exploring new technologies and creating practical solutions that can make a positive impact.
 
