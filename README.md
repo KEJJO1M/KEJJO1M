@@ -1,4 +1,4 @@
-# 👋 HELLO, I'M MUHIRE JOY (KEJJO)
+
 
 <!-- markdownlint-disable MD033 MD013 -->
 
@@ -6,8 +6,8 @@
   <img width="100%" alt="CODED banner" src="https://github.com/user-attachments/assets/b89fcbfe-0990-45a5-99d8-4ae8b90f2977" />
 </p>
 
-<h3 align="center">
-  💜 PASSIONATE SOFTWARE DEVELOPER | TECHNOLOGY ENTHUSIAST
+<h3 align="center"># 👋 HELLO, I'M MUHIRE JOY (KEJJO)
+ SOFTWARE DEVELOPER | TECHNOLOGY ENTHUSIAST | embedded system 
 </h3>
 
 ---
