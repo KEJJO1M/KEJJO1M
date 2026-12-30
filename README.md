@@ -74,11 +74,11 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 
 ---
 
-## 💻 Most Used Languages
+<!-- ## 💻 Most Used Languages
 
 <p align="center">
   <img width="60%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KEJJO1M&layout=compact&theme=tokyonight&bg_color=000000&title_color=bc7aff&text_color=ffffff&border_color=8b2cff"/>
-</p>
+</p> -->
 
 ---
 
