@@ -65,12 +65,12 @@ A fun storytelling website with funny stories, myths, legends and fascinating di
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ## 📊 GitHub Statistics
 
 <p align="center">
   <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=KEJJO1M&show_icons=true&theme=tokyonight&bg_color=000000&title_color=bc7aff&icon_color=bc7aff&text_color=ffffff&border_color=8b2cff"/>
   <img width="49%" alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=KEJJO1M&theme=tokyonight&background=000000&ring=bc7aff&fire=bc7aff&currStreakLabel=bc7aff&border=8b2cff"/>
-</p>
+</p> -->
 
 ---
 
